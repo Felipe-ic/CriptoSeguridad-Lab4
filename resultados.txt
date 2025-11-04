@@ -1,0 +1,70 @@
+PS C:\Users\Usuario\Desktop\lab4 cripto> & C:/Users/Usuario/AppData/Local/Microsoft/WindowsApps/python3.12.exe "c:/Users/Usuario/Desktop/lab4 cripto/test.py"
+===============================================
+       LAB 4 - CIFRADO SIMÉTRICO (CBC)
+===============================================
+
+=== [PUNTO 2.2] Solicitud de datos ===
+Ingrese la CLAVE (Key): seguridad
+Ingrese el VECTOR DE INICIALIZACIÓN (IV): inicio123
+Ingrese el TEXTO a cifrar: laboratorio cifrado simetrico
+
+=== [PUNTO 2.3] Ajuste de claves ===
+[DES] Clave demasiado larga -> Truncada a 8 bytes.
+--> Clave final (Hex): 7365677572696461
+[3DES] Clave demasiado corta -> Rellenada con 15 bytes aleatorios.
+--> Clave final (Hex): 7365677572696461646a27d3bd5d5537aeaa2eafed089da8
+[AES-256] Clave demasiado corta -> Rellenada con 23 bytes aleatorios.
+--> Clave final (Hex): 736567757269646164905449df150d6108199555d83cb9508e070b384e67b02c
+
+=== [PUNTO 2.4] Cifrado/Descifrado ===
+
+===== Procesando DES (Modo CBC) =====
+IV usado (Hex): 696e6963696f3132
+Texto Cifrado (Hex): 9b07c126825cb07cc14d837af03c757e06ba36d6653a0497d8441ab52102c5e6
+Texto Descifrado: laboratorio cifrado simetrico
+✅ Verificación: El texto descifrado coincide con el original.
+
+===== Procesando 3DES (Modo CBC) =====
+IV usado (Hex): 696e6963696f3132
+Texto Cifrado (Hex): 868bd2f93264d49906cc7dc5c9685dd8240476a8caa62d8f0b2b8f689a1abde2
+Texto Descifrado: laboratorio cifrado simetrico
+✅ Verificación: El texto descifrado coincide con el original.
+
+===== Procesando AES-256 (Modo CBC) =====
+IV usado (Hex): 696e6963696f31323300000000000000
+Texto Cifrado (Hex): 447bdf012588dbb6b9f24845c29bdcefaea0c2f812091edf1ad573e5030b82a8
+IV usado (Hex): 696e6963696f31323300000000000000
+IV usado (Hex): 696e6963696f31323300000000000000
+IV usado (Hex): 696e6963696f31323300000000000000
+IV usado (Hex): 696e6963696f31323300000000000000
+IV usado (Hex): 696e6963696f31323300000000000000
+IV usado (Hex): 696e6963696f31323300000000000000
+Texto Cifrado (Hex): 447bdf012588dbb6b9f24845c29bdcefaea0c2f812091edf1ad573e5030b82a8
+Texto Descifrado: laboratorio cifrado simetrico
+IV usado (Hex): 696e6963696f31323300000000000000
+Texto Cifrado (Hex): 447bdf012588dbb6b9f24845c29bdcefaea0c2f812091edf1ad573e5030b82a8
+IV usado (Hex): 696e6963696f31323300000000000000
+IV usado (Hex): 696e6963696f31323300000000000000
+IV usado (Hex): 696e6963696f31323300000000000000
+Texto Cifrado (Hex): 447bdf012588dbb6b9f24845c29bdcefaea0c2f812091edf1ad573e5030b82a8
+IV usado (Hex): 696e6963696f31323300000000000000
+IV usado (Hex): 696e6963696f31323300000000000000
+Texto Cifrado (Hex): 447bdf012588dbb6b9f24845c29bdcefaea0c2f812091edf1ad573e5030b82a8
+Texto Descifrado: laboratorio cifrado simetrico
+✅ Verificación: El texto descifrado coincide con el original.
+
+================= FIN DEL PROCESO ====================
+Resultados finales:
+
+DES:
+  → Cifrado (hex): 9b07c126825cb07cc14d837af03c757e06ba36d6653a0497d8441ab52102c5e6
+  → Descifrado: laboratorio cifrado simetrico
+-------------------------------------------------------
+3DES:
+  → Cifrado (hex): 868bd2f93264d49906cc7dc5c9685dd8240476a8caa62d8f0b2b8f689a1abde2
+  → Descifrado: laboratorio cifrado simetrico
+-------------------------------------------------------
+AES-256:
+  → Cifrado (hex): 447bdf012588dbb6b9f24845c29bdcefaea0c2f812091edf1ad573e5030b82a8
+  → Descifrado: laboratorio cifrado simetrico
+-------------------------------------------------------
